@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    background: #f37f7f; /* color de fondo */
+    height: 100vh;
+    overflow: hidden;
+}
+
+.snow-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.copo {
+    position: absolute;
+    top: -50px; /* empieza fuera de la pantalla */
+    width: 50px; /* tamaño del copo */
+    animation-name: caer;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+/* Animación de caída con desplazamiento lateral suave */
+@keyframes caer {
+    0% {
+        transform: translateY(0) translateX(0);
+    }
+    50% {
+        transform: translateY(50vh) translateX(15px);
+    }
+    100% {
+        transform: translateY(100vh) translateX(0);
+    }
+}
+.copo {
+    position: absolute;
+    top: -50px;
+    width: 50px;
+    animation-name: caer;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+
+    opacity: 0.7;          /* más transparente */
+    filter: blur(0.5px);   /* un poco de suavizado */
+}
